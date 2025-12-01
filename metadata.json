@@ -1,0 +1,7 @@
+{
+  "name": "Bangladesh Heritage Project: 1971 Archive",
+  "description": "AI-powered archive to recognize, preserve, and honor the Freedom Fighters (Muktijoddhas) and Martyrs of the Bangladesh Liberation War using photo analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
